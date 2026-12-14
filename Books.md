@@ -2,7 +2,7 @@
 
 ## 2027
 
-* xxxxx by yyyyy (Gordon & Megan) 19 January 2027
+* Fingersmith by Sarah Waters (Gordon & Megan) 19 January 2027
 
 ## 2026
 
